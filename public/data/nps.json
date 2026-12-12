@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 18:31 KST (공시 없음 — 이전 데이터 유지)",
+  "updated_at": "2026-12-12 18:58 KST",
   "source": "금감원 DART — 임원ㆍ주요주주특정증권등소유상황보고서(D002) + dart.fss.or.kr 뷰어 파싱",
   "stocks": [
     {
@@ -243,17 +243,17 @@
       "rank": 30
     },
     {
-      "name": "파라다이스",
+      "name": "LIG디펜스앤에어로스페이스",
       "value": 10.01,
-      "change": 0.0,
+      "change": 0.08,
       "amount": "지분율 10.01%",
-      "rcept_dt": "2026-11-10",
+      "rcept_dt": "2026-12-09",
       "rank": 31
     },
     {
       "name": "NC",
       "value": 10.0,
-      "change": -0.03,
+      "change": 0.0,
       "amount": "지분율 10.00%",
       "rcept_dt": "2026-12-09",
       "rank": 32
@@ -341,7 +341,7 @@
     {
       "name": "현대해상",
       "value": 9.96,
-      "change": -2.41,
+      "change": 0.0,
       "amount": "지분율 9.96%",
       "rcept_dt": "2026-12-09",
       "rank": 43
@@ -379,19 +379,19 @@
       "rank": 47
     },
     {
-      "name": "LIG디펜스앤에어로스페이스",
-      "value": 9.93,
-      "change": 0.0,
-      "amount": "지분율 9.93%",
-      "rcept_dt": "2026-09-30",
-      "rank": 48
-    },
-    {
       "name": "아모레퍼시픽",
       "value": 9.9,
       "change": 0.0,
       "amount": "지분율 9.90%",
       "rcept_dt": "2026-10-06",
+      "rank": 48
+    },
+    {
+      "name": "파라다이스",
+      "value": 9.87,
+      "change": -0.14,
+      "amount": "지분율 9.87%",
+      "rcept_dt": "2026-12-09",
       "rank": 49
     },
     {
@@ -413,7 +413,7 @@
     {
       "name": "대덕전자",
       "value": 9.69,
-      "change": 0.18,
+      "change": 0.0,
       "amount": "지분율 9.69%",
       "rcept_dt": "2026-12-09",
       "rank": 52
@@ -452,10 +452,10 @@
     },
     {
       "name": "두산",
-      "value": 7.75,
-      "change": 0.0,
-      "amount": "지분율 7.75%",
-      "rcept_dt": "2026-10-28",
+      "value": 7.85,
+      "change": 0.1,
+      "amount": "지분율 7.85%",
+      "rcept_dt": "2026-12-09",
       "rank": 57
     },
     {
@@ -516,6 +516,30 @@
     }
   ],
   "changes": [
+    {
+      "name": "LIG디펜스앤에어로스페이스",
+      "value": 10.01,
+      "prev": 9.93,
+      "change": 0.08,
+      "rcept_dt": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "name": "파라다이스",
+      "value": 9.87,
+      "prev": 10.01,
+      "change": -0.14,
+      "rcept_dt": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "name": "두산",
+      "value": 7.85,
+      "prev": 7.75,
+      "change": 0.1,
+      "rcept_dt": "2026-12-09",
+      "is_new": false
+    },
     {
       "name": "NC",
       "value": 10.0,
