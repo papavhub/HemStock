@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 18:58 KST",
+  "updated_at": "2026-12-13 16:48 KST",
   "source": "금감원 DART — 임원ㆍ주요주주특정증권등소유상황보고서(D002) + dart.fss.or.kr 뷰어 파싱",
   "stocks": [
     {
@@ -245,7 +245,7 @@
     {
       "name": "LIG디펜스앤에어로스페이스",
       "value": 10.01,
-      "change": 0.08,
+      "change": 0.0,
       "amount": "지분율 10.01%",
       "rcept_dt": "2026-12-09",
       "rank": 31
@@ -389,7 +389,7 @@
     {
       "name": "파라다이스",
       "value": 9.87,
-      "change": -0.14,
+      "change": 0.0,
       "amount": "지분율 9.87%",
       "rcept_dt": "2026-12-09",
       "rank": 49
@@ -453,7 +453,7 @@
     {
       "name": "두산",
       "value": 7.85,
-      "change": 0.1,
+      "change": 0.0,
       "amount": "지분율 7.85%",
       "rcept_dt": "2026-12-09",
       "rank": 57
