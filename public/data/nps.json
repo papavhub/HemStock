@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 23:30 KST (공시 없음 — 이전 데이터 유지)",
+  "updated_at": "2026-12-16 17:51 KST",
   "source": "금감원 DART — 임원ㆍ주요주주특정증권등소유상황보고서(D002) + dart.fss.or.kr 뷰어 파싱",
   "stocks": [
     {
@@ -139,20 +139,12 @@
       "rank": 17
     },
     {
-      "name": "롯데쇼핑",
-      "value": 10.81,
-      "change": 0.0,
-      "amount": "지분율 10.81%",
-      "rcept_dt": "2026-10-06",
-      "rank": 18
-    },
-    {
       "name": "영원무역",
       "value": 10.79,
       "change": 0.0,
       "amount": "지분율 10.79%",
       "rcept_dt": "2026-10-06",
-      "rank": 19
+      "rank": 18
     },
     {
       "name": "한올바이오파마",
@@ -160,7 +152,7 @@
       "change": 0.0,
       "amount": "지분율 10.63%",
       "rcept_dt": "2026-10-06",
-      "rank": 20
+      "rank": 19
     },
     {
       "name": "효성티앤씨",
@@ -168,7 +160,7 @@
       "change": 0.0,
       "amount": "지분율 10.62%",
       "rcept_dt": "2026-12-02",
-      "rank": 21
+      "rank": 20
     },
     {
       "name": "HL만도",
@@ -176,7 +168,7 @@
       "change": 0.0,
       "amount": "지분율 10.56%",
       "rcept_dt": "2026-10-06",
-      "rank": 22
+      "rank": 21
     },
     {
       "name": "대상",
@@ -184,7 +176,7 @@
       "change": 0.0,
       "amount": "지분율 10.38%",
       "rcept_dt": "2026-10-06",
-      "rank": 23
+      "rank": 22
     },
     {
       "name": "현대백화점",
@@ -192,7 +184,7 @@
       "change": 0.0,
       "amount": "지분율 10.31%",
       "rcept_dt": "2026-10-06",
-      "rank": 24
+      "rank": 23
     },
     {
       "name": "DL",
@@ -200,7 +192,7 @@
       "change": 0.0,
       "amount": "지분율 10.16%",
       "rcept_dt": "2026-10-06",
-      "rank": 25
+      "rank": 24
     },
     {
       "name": "한미약품",
@@ -208,7 +200,7 @@
       "change": 0.0,
       "amount": "지분율 10.15%",
       "rcept_dt": "2026-10-06",
-      "rank": 26
+      "rank": 25
     },
     {
       "name": "진성티이씨",
@@ -216,7 +208,7 @@
       "change": 0.0,
       "amount": "지분율 10.10%",
       "rcept_dt": "2026-10-20",
-      "rank": 27
+      "rank": 26
     },
     {
       "name": "대한항공",
@@ -224,7 +216,7 @@
       "change": 0.0,
       "amount": "지분율 10.06%",
       "rcept_dt": "2026-11-10",
-      "rank": 28
+      "rank": 27
     },
     {
       "name": "NHN",
@@ -232,7 +224,7 @@
       "change": 0.0,
       "amount": "지분율 10.04%",
       "rcept_dt": "2026-12-01",
-      "rank": 29
+      "rank": 28
     },
     {
       "name": "키움증권",
@@ -240,7 +232,7 @@
       "change": 0.0,
       "amount": "지분율 10.03%",
       "rcept_dt": "2026-11-19",
-      "rank": 30
+      "rank": 29
     },
     {
       "name": "LIG디펜스앤에어로스페이스",
@@ -248,7 +240,23 @@
       "change": 0.0,
       "amount": "지분율 10.01%",
       "rcept_dt": "2026-12-09",
+      "rank": 30
+    },
+    {
+      "name": "현대제철",
+      "value": 10.01,
+      "change": 0.07,
+      "amount": "지분율 10.01%",
+      "rcept_dt": "2026-12-16",
       "rank": 31
+    },
+    {
+      "name": "롯데쇼핑",
+      "value": 10.0,
+      "change": -0.81,
+      "amount": "지분율 10.00%",
+      "rcept_dt": "2026-12-15",
+      "rank": 32
     },
     {
       "name": "NC",
@@ -256,7 +264,7 @@
       "change": 0.0,
       "amount": "지분율 10.00%",
       "rcept_dt": "2026-12-09",
-      "rank": 32
+      "rank": 33
     },
     {
       "name": "효성중공업",
@@ -264,7 +272,7 @@
       "change": 0.0,
       "amount": "지분율 10.00%",
       "rcept_dt": "2026-08-03",
-      "rank": 33
+      "rank": 34
     },
     {
       "name": "이수페타시스",
@@ -272,14 +280,6 @@
       "change": 0.0,
       "amount": "지분율 10.00%",
       "rcept_dt": "2026-10-12",
-      "rank": 34
-    },
-    {
-      "name": "삼성E&A",
-      "value": 10.0,
-      "change": 0.0,
-      "amount": "지분율 10.00%",
-      "rcept_dt": "2026-10-28",
       "rank": 35
     },
     {
@@ -307,12 +307,20 @@
       "rank": 38
     },
     {
+      "name": "삼성E&A",
+      "value": 9.98,
+      "change": -0.02,
+      "amount": "지분율 9.98%",
+      "rcept_dt": "2026-12-15",
+      "rank": 39
+    },
+    {
       "name": "현대엘리베이터",
       "value": 9.98,
       "change": 0.0,
       "amount": "지분율 9.98%",
       "rcept_dt": "2026-12-02",
-      "rank": 39
+      "rank": 40
     },
     {
       "name": "LX인터내셔널",
@@ -320,7 +328,7 @@
       "change": 0.0,
       "amount": "지분율 9.98%",
       "rcept_dt": "2026-10-30",
-      "rank": 40
+      "rank": 41
     },
     {
       "name": "빙그레",
@@ -328,7 +336,7 @@
       "change": 0.0,
       "amount": "지분율 9.97%",
       "rcept_dt": "2026-11-16",
-      "rank": 41
+      "rank": 42
     },
     {
       "name": "팬오션",
@@ -336,7 +344,7 @@
       "change": 0.0,
       "amount": "지분율 9.97%",
       "rcept_dt": "2026-11-10",
-      "rank": 42
+      "rank": 43
     },
     {
       "name": "현대해상",
@@ -344,7 +352,7 @@
       "change": 0.0,
       "amount": "지분율 9.96%",
       "rcept_dt": "2026-12-09",
-      "rank": 43
+      "rank": 44
     },
     {
       "name": "대웅제약",
@@ -352,14 +360,6 @@
       "change": 0.0,
       "amount": "지분율 9.95%",
       "rcept_dt": "2026-08-21",
-      "rank": 44
-    },
-    {
-      "name": "현대제철",
-      "value": 9.94,
-      "change": 0.0,
-      "amount": "지분율 9.94%",
-      "rcept_dt": "2026-12-02",
       "rank": 45
     },
     {
@@ -452,10 +452,10 @@
     },
     {
       "name": "두산",
-      "value": 7.85,
-      "change": 0.0,
-      "amount": "지분율 7.85%",
-      "rcept_dt": "2026-12-09",
+      "value": 7.76,
+      "change": -0.09,
+      "amount": "지분율 7.76%",
+      "rcept_dt": "2026-12-15",
       "rank": 57
     },
     {
@@ -516,6 +516,38 @@
     }
   ],
   "changes": [
+    {
+      "name": "현대제철",
+      "value": 10.01,
+      "prev": 9.94,
+      "change": 0.07,
+      "rcept_dt": "2026-12-16",
+      "is_new": false
+    },
+    {
+      "name": "삼성E&A",
+      "value": 9.98,
+      "prev": 10.0,
+      "change": -0.02,
+      "rcept_dt": "2026-12-15",
+      "is_new": false
+    },
+    {
+      "name": "두산",
+      "value": 7.76,
+      "prev": 7.85,
+      "change": -0.09,
+      "rcept_dt": "2026-12-15",
+      "is_new": false
+    },
+    {
+      "name": "롯데쇼핑",
+      "value": 10.0,
+      "prev": 10.81,
+      "change": -0.81,
+      "rcept_dt": "2026-12-15",
+      "is_new": false
+    },
     {
       "name": "LIG디펜스앤에어로스페이스",
       "value": 10.01,
@@ -1250,30 +1282,6 @@
       "prev": 9.89,
       "change": 0.32,
       "rcept_dt": "2026-09-17",
-      "is_new": false
-    },
-    {
-      "name": "GS리테일",
-      "value": 9.94,
-      "prev": 10.27,
-      "change": -0.33,
-      "rcept_dt": "2026-09-14",
-      "is_new": false
-    },
-    {
-      "name": "대덕전자",
-      "value": 9.57,
-      "prev": null,
-      "change": null,
-      "rcept_dt": "2026-09-14",
-      "is_new": true
-    },
-    {
-      "name": "S-Oil",
-      "value": 9.7,
-      "prev": 9.66,
-      "change": 0.04,
-      "rcept_dt": "2026-09-14",
       "is_new": false
     }
   ]
