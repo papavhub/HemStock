@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:51 KST",
+  "updated_at": "2026-12-17 09:41 KST",
   "source": "금감원 DART — 임원ㆍ주요주주특정증권등소유상황보고서(D002) + dart.fss.or.kr 뷰어 파싱",
   "stocks": [
     {
@@ -245,7 +245,7 @@
     {
       "name": "현대제철",
       "value": 10.01,
-      "change": 0.07,
+      "change": 0.0,
       "amount": "지분율 10.01%",
       "rcept_dt": "2026-12-16",
       "rank": 31
@@ -253,7 +253,7 @@
     {
       "name": "롯데쇼핑",
       "value": 10.0,
-      "change": -0.81,
+      "change": 0.0,
       "amount": "지분율 10.00%",
       "rcept_dt": "2026-12-15",
       "rank": 32
@@ -309,7 +309,7 @@
     {
       "name": "삼성E&A",
       "value": 9.98,
-      "change": -0.02,
+      "change": 0.0,
       "amount": "지분율 9.98%",
       "rcept_dt": "2026-12-15",
       "rank": 39
@@ -453,7 +453,7 @@
     {
       "name": "두산",
       "value": 7.76,
-      "change": -0.09,
+      "change": 0.0,
       "amount": "지분율 7.76%",
       "rcept_dt": "2026-12-15",
       "rank": 57
@@ -1258,30 +1258,6 @@
       "prev": 9.87,
       "change": 0.17,
       "rcept_dt": "2026-09-29",
-      "is_new": false
-    },
-    {
-      "name": "아모레퍼시픽",
-      "value": 9.56,
-      "prev": null,
-      "change": null,
-      "rcept_dt": "2026-09-17",
-      "is_new": true
-    },
-    {
-      "name": "NC",
-      "value": 9.76,
-      "prev": null,
-      "change": null,
-      "rcept_dt": "2026-09-17",
-      "is_new": true
-    },
-    {
-      "name": "대한유화",
-      "value": 10.21,
-      "prev": 9.89,
-      "change": 0.32,
-      "rcept_dt": "2026-09-17",
       "is_new": false
     }
   ]
