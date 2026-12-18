@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:37 KST",
+  "updated_at": "2026-12-19 07:33 KST",
   "source": "Yahoo Finance (yfinance) — KOSPI 주요주 80종목 기준",
   "latest": {
     "highs": 1,
@@ -8,11 +8,6 @@
     "total": 80
   },
   "series": [
-    {
-      "date": "11/18",
-      "highs": 1,
-      "lows": 23
-    },
     {
       "date": "11/19",
       "highs": 0,
@@ -157,15 +152,14 @@
       "date": "12/18",
       "highs": 1,
       "lows": 7
+    },
+    {
+      "date": "12/19",
+      "highs": 1,
+      "lows": 7
     }
   ],
   "adr_series": [
-    {
-      "date": "09/21",
-      "adr": 57.9,
-      "adv": 39,
-      "dec": 40
-    },
     {
       "date": "09/22",
       "adr": 66.1,
@@ -519,11 +513,17 @@
       "adr": 91.2,
       "adv": 49,
       "dec": 28
+    },
+    {
+      "date": "12/18",
+      "adr": 102.8,
+      "adv": 35,
+      "dec": 41
     }
   ],
   "adr_latest": {
-    "value": 91.2,
-    "adv": 49,
-    "dec": 28
+    "value": 102.8,
+    "adv": 35,
+    "dec": 41
   }
 }
