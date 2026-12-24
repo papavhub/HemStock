@@ -1,12 +1,8 @@
 {
-  "updated_at": "2026-12-24 08:37 KST",
+  "updated_at": "2026-12-25 08:19 KST",
   "source": "FRED (St. Louis Fed) + World Bank + 한국은행 ECOS",
   "hy_spread": {
     "series": [
-      {
-        "date": "08-19",
-        "value": 2.73
-      },
       {
         "date": "08-20",
         "value": 2.75
@@ -362,12 +358,16 @@
       {
         "date": "12-22",
         "value": 3.58
+      },
+      {
+        "date": "12-23",
+        "value": 3.55
       }
     ],
-    "latest": 3.58,
-    "prev": 3.57,
-    "change": 0.01,
-    "change_pct": 0.28
+    "latest": 3.55,
+    "prev": 3.58,
+    "change": -0.03,
+    "change_pct": -0.84
   },
   "buffett_us": {
     "series": [
