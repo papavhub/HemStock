@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 11:07 KST",
+  "updated_at": "2026-12-30 09:00 KST",
   "source": "금감원 DART — 임원ㆍ주요주주특정증권등소유상황보고서(D002) + dart.fss.or.kr 뷰어 파싱",
   "stocks": [
     {
@@ -211,12 +211,20 @@
       "rank": 26
     },
     {
+      "name": "LIG디펜스앤에어로스페이스",
+      "value": 10.1,
+      "change": 0.09,
+      "amount": "지분율 10.10%",
+      "rcept_dt": "2026-12-29",
+      "rank": 27
+    },
+    {
       "name": "대한항공",
       "value": 10.06,
       "change": 0.0,
       "amount": "지분율 10.06%",
       "rcept_dt": "2026-11-10",
-      "rank": 27
+      "rank": 28
     },
     {
       "name": "한화엔진",
@@ -224,7 +232,7 @@
       "change": 0.0,
       "amount": "지분율 10.06%",
       "rcept_dt": "2026-12-22",
-      "rank": 28
+      "rank": 29
     },
     {
       "name": "NHN",
@@ -232,7 +240,7 @@
       "change": 0.0,
       "amount": "지분율 10.04%",
       "rcept_dt": "2026-12-01",
-      "rank": 29
+      "rank": 30
     },
     {
       "name": "LG씨엔에스",
@@ -240,7 +248,7 @@
       "change": 0.0,
       "amount": "지분율 10.04%",
       "rcept_dt": "2026-12-22",
-      "rank": 30
+      "rank": 31
     },
     {
       "name": "키움증권",
@@ -248,14 +256,6 @@
       "change": 0.0,
       "amount": "지분율 10.03%",
       "rcept_dt": "2026-11-19",
-      "rank": 31
-    },
-    {
-      "name": "LIG디펜스앤에어로스페이스",
-      "value": 10.01,
-      "change": 0.0,
-      "amount": "지분율 10.01%",
-      "rcept_dt": "2026-12-09",
       "rank": 32
     },
     {
@@ -428,10 +428,10 @@
     },
     {
       "name": "대덕전자",
-      "value": 9.69,
-      "change": 0.0,
-      "amount": "지분율 9.69%",
-      "rcept_dt": "2026-12-09",
+      "value": 9.63,
+      "change": -0.06,
+      "amount": "지분율 9.63%",
+      "rcept_dt": "2026-12-29",
       "rank": 54
     },
     {
@@ -524,6 +524,22 @@
     }
   ],
   "changes": [
+    {
+      "name": "LIG디펜스앤에어로스페이스",
+      "value": 10.1,
+      "prev": 10.01,
+      "change": 0.09,
+      "rcept_dt": "2026-12-29",
+      "is_new": false
+    },
+    {
+      "name": "대덕전자",
+      "value": 9.63,
+      "prev": 9.69,
+      "change": -0.06,
+      "rcept_dt": "2026-12-29",
+      "is_new": false
+    },
     {
       "name": "LG씨엔에스",
       "value": 10.04,
@@ -1259,22 +1275,6 @@
       "change": -0.05,
       "rcept_dt": "2026-10-06",
       "is_new": false
-    },
-    {
-      "name": "LIG디펜스앤에어로스페이스",
-      "value": 9.93,
-      "prev": 9.98,
-      "change": -0.05,
-      "rcept_dt": "2026-09-30",
-      "is_new": false
-    },
-    {
-      "name": "이수페타시스",
-      "value": 10.02,
-      "prev": null,
-      "change": null,
-      "rcept_dt": "2026-09-30",
-      "is_new": true
     }
   ]
 }
